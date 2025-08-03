@@ -1,0 +1,50 @@
+.container {
+  width: 100%;
+  height: 100vh;
+  background-color: #CCCCFF;
+  padding-top: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.call-info {
+  background-color: #FDF9FF;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  color: #2D006B;
+  text-align: center;
+}
+
+.call-info h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.call-info p {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.call-info .phone {
+  font-weight: bold;
+  font-size: 26px;
+}
+
+.call-info button {
+  margin-top: 20px;
+  width: 200px;
+  height: 40px;
+  background-color: #2D006B;
+  color: #FDF9FF;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.call-info button:hover {
+  background-color: #4c00a8;
+}
